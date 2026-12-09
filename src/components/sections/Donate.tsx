@@ -85,6 +85,18 @@ const DonateBox = () => {
       <p className="mt-3 text-xs text-white/80">
         Checkout opens securely on Stripe in a new tab.
       </p>
+      <p className="mt-4 text-sm leading-relaxed text-white/90">
+        If you would like to gift a donation to FLAL in honor of someone this
+        holiday season, please email us at{" "}
+        <a
+          href="mailto:hello@friendsoflal.org"
+          className="font-bold underline underline-offset-2 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary"
+        >
+          hello@friendsoflal.org
+        </a>{" "}
+        after you have made your donation with the full name of the recipient,
+        and we will email you a customized gift certificate.
+      </p>
     </aside>
   );
 };
