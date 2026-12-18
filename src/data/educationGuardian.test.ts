@@ -7,9 +7,9 @@ describe("Education Guardian campaign", () => {
     expect(educationGuardian.learningYears).toBe(1);
   });
 
-  it("shows the confirmed $21,324 raised", () => {
-    expect(educationGuardian.raisedAmount).toBe(26870);
-    expect(fundraisingProgress(educationGuardian.raisedAmount, educationGuardian.fundraisingGoal)).toBeCloseTo(26870 / 60000 * 100, 6);
+  it("shows the confirmed $29,510 raised", () => {
+    expect(educationGuardian.raisedAmount).toBe(29510);
+    expect(fundraisingProgress(educationGuardian.raisedAmount, educationGuardian.fundraisingGoal)).toBeCloseTo(29510 / 60000 * 100, 6);
   });
 
   it("calculates progress and caps it at the goal", () => {
