@@ -19,6 +19,9 @@ const Footer = () => {
             <p className="text-sm md:text-base text-white/85 leading-relaxed">
               {resolve(data, "footer-org", "Friends of Lebanese Alternative Learning")} · {resolve(data, "footer-location", "Washington, D.C.")} · {resolve(data, "footer-legal", "U.S. 501(c)(3) · EIN 99-3511136")}
             </p>
+            <p className="mt-3 text-sm md:text-base text-white/85 leading-relaxed">
+              FLAL is an independent U.S. nonprofit. It is separate from LAL and retains full discretion and control over all contributions.
+            </p>
           </div>
 
           <div className="flex flex-col gap-2 md:items-end text-sm md:text-base">
