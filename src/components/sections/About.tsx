@@ -4,7 +4,7 @@ import { resolve } from "@/utils/dataLoader";
 const defaultColumns = [
   {
     title: "Who is FLAL?",
-    body: "Friends of Lebanese Alternative Learning (FLAL) is a U.S. 501(c)(3) organization based in Washington, D.C. FLAL supports education in Lebanon, including through grants to Lebanese Alternative Learning (LAL), a Lebanese NGO that believes in the power of education to mobilize change and brighten futures. LAL works to bring quality learning through technology to the least privileged places, anytime, anywhere.",
+    body: "Friends of Lebanese Alternative Learning (FLAL) is a 501(c)(3) organization based in Washington, D.C., that supports the work of Lebanese Alternative Learning (LAL), a Lebanese NGO that believes in the power of education to mobilize change and brighten futures. LAL spreads seeds of education in the least privileged of places, granting access to quality learning through technology, anytime, anywhere.",
   },
   {
     title: "Why a separate U.S. nonprofit?",
@@ -12,7 +12,7 @@ const defaultColumns = [
   },
   {
     title: "How does FLAL support LAL?",
-    body: "FLAL's board reviews and approves grants that advance FLAL's charitable mission. LAL is FLAL's primary grantee, and FLAL grants support programs such as offline learning technology, teacher training, and free digital curriculum for Lebanese children who might otherwise be left behind. Each grant is made under a written grant agreement, and LAL reports back to FLAL on how the funds are used. FLAL handles fundraising, donor stewardship, and grantmaking in the U.S.",
+    body: "FLAL makes grants to LAL to support offline learning technology, teacher training, and free digital curriculum for Lebanese children who would otherwise be left behind. FLAL handles fundraising, donor stewardship, and grantmaking in the U.S. so LAL can stay focused on impact in the classroom.",
   },
 ];
 

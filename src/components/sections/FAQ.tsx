@@ -14,11 +14,11 @@ const defaultFaqs = [
   },
   {
     q: "Where do my donations actually go?",
-    a: "Your donation goes to FLAL. FLAL's board decides how funds are used in support of its charitable mission. This is mainly through grants to LAL for programs in Lebanon such as offline learning technology, free K–12 digital curriculum, teacher training, and community Learning Spaces. FLAL keeps its operating costs lean.",
+    a: "Donations to FLAL fund grants that support LAL's programs on the ground in Lebanon, including offline learning technology, free K–12 digital curriculum, teacher training, and community Learning Spaces. FLAL keeps operating costs lean so as much as possible goes toward this work.",
   },
   {
     q: "Why give through FLAL instead of directly to LAL?",
-    a: "FLAL is a U.S. nonprofit, so U.S. donors get a tax-deductible receipt and the assurance of U.S. compliance and reporting. Gifts to FLAL are not gifts to LAL. FLAL independently reviews and approves its grants, makes them under written agreements, and requires grantees to report on how funds are used. Donors may say they would like their gift used for LAL's work, and FLAL will consider that preference, but final decisions rest with FLAL's board.",
+    a: "FLAL lets U.S. donors support LAL's work with the confidence, compliance, and tax benefits of an American nonprofit. We handle U.S. reporting, donor stewardship, and grantmaking, so you get a tax-deductible receipt and LAL gets the resources it needs.",
   },
 ];
 
